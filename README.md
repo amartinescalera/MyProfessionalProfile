@@ -1,0 +1,2 @@
+# Professional profile
+Edit data/resume.en.json (JSON Resume-inspired format with dateLabel and internships extensions). Public data excludes phone and email. GitHub Actions builds HTML, Markdown and PDF as workflow artifacts. Local: pip install playwright; python -m playwright install chromium; python scripts/generate.py. WordPress reads the raw JSON URL. PDF artifacts are not publicly hosted automatically.

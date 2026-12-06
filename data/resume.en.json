@@ -1,0 +1,224 @@
+{
+  "basics": {
+    "name": "Antonio Martín de la Escalera Hernández",
+    "label": "AI Engineer | Software & Data Architect",
+    "url": "https://www.antoniomartin.info/",
+    "summary": "Software and Data Architect with 20+ years of software engineering experience, specialising in applied AI, generative AI and cloud-native architectures. Combines extensive expertise in Java, backend engineering and distributed data platforms with Python development and hands-on projects involving LLMs, RAG and AI-assisted engineering. Currently pursuing a Master’s degree in Data Science and Engineering at UNED, focusing on Machine Learning and NLP. Experienced in designing secure, scalable and resilient enterprise systems in highly regulated industries.",
+    "location": {
+      "city": "Madrid",
+      "countryCode": "ES"
+    }
+  },
+  "work": [
+    {
+      "name": "Wata Factory (Client: Netfonds)",
+      "position": "Senior Software Engineer",
+      "dateLabel": "May 2026 – Present",
+      "highlights": [
+        "Design and develop scalable backend microservices and REST APIs for a German financial services and wealth management platform using Java 25, Dropwizard, Jdbi 3 and Kafka.",
+        "Improve software reliability and automated integration testing through Testcontainers and WireMock.",
+        "Integrate AI-assisted engineering workflows using Cursor, Claude, custom rules and Model Context Protocol (MCP)."
+      ]
+    },
+    {
+      "name": "PagoNxt",
+      "position": "Software Architect",
+      "dateLabel": "May 2021 – May 2026",
+      "highlights": [
+        "Led architectural modernisation of mission-critical banking and payment systems, designing resilient distributed architectures, driving DDD adoption, evolving Kafka and RabbitMQ integrations, and supporting cloud and Kubernetes migrations.",
+        "Reduced software delivery lead time by approximately 50% through CI/CD optimisation and automated testing, while driving architectural governance, engineering standards and technical mentoring."
+      ]
+    },
+    {
+      "name": "Wata Factory",
+      "position": "Senior Software Engineer",
+      "dateLabel": "September 2020 – April 2021",
+      "highlights": [
+        "Developed Java 11 backend services and integrated Angular applications for a German enterprise CRM platform, collaborating with international stakeholders to deliver business-aligned software solutions."
+      ]
+    },
+    {
+      "name": "Optima Gaming",
+      "position": "Software Architect",
+      "dateLabel": "May 2019 – September 2020",
+      "highlights": [
+        "Contributed to the migration of a large-scale monolithic gaming platform towards a scalable microservices architecture.",
+        "Evaluated and implemented distributed data processing solutions using Apache Spark, alongside cloud-ready Spring Boot microservices."
+      ]
+    },
+    {
+      "name": "Strategy Big Data",
+      "position": "Data Engineer & Software Architect",
+      "dateLabel": "October 2017 – April 2019",
+      "highlights": [
+        "Designed and implemented scalable ETL pipelines using Scala and Apache Spark, integrating multiple external data sources into Google BigQuery.",
+        "Delivered cloud-based data engineering solutions supporting enterprise analytics and reporting for Beam Suntory, collaborating with international teams in Chicago and Madrid."
+      ]
+    },
+    {
+      "name": "Datio Big Data",
+      "position": "Data Engineer & Software Architect",
+      "dateLabel": "August 2016 – October 2017",
+      "highlights": [
+        "Designed scalable data ingestion and processing pipelines using Apache Spark and Kafka for an enterprise banking data lake, leveraging Avro and Parquet.",
+        "Supported the migration of legacy SAS workflows to distributed Spark-based processing, improving data processing scalability and performance."
+      ]
+    },
+    {
+      "name": "Thomas Cook Group, London, UK",
+      "position": "Senior Software Engineer",
+      "dateLabel": "March 2014 – July 2016",
+      "highlights": [
+        "Designed REST APIs using TDD, achieving over 80% test coverage; integrated external providers into a scalable travel platform."
+      ]
+    },
+    {
+      "name": "Opodo / eDreams ODIGEO",
+      "position": "Senior Developer",
+      "dateLabel": "December 2011 – March 2014",
+      "highlights": [
+        "Integrated flight and shopping basket services with a unified group platform, external travel providers and online payment solutions."
+      ]
+    },
+    {
+      "name": "Pap Tecnos / Tecnogram",
+      "position": "Developer & Analyst Programmer",
+      "dateLabel": "May 2007 – November 2011",
+      "highlights": [
+        "Designed and developed Java-based enterprise applications for Airbus Military, supporting 24/7 operational stability and real-time monitoring."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "UNED",
+      "studyType": "Master’s Degree in Data Science and Engineering (In Progress)",
+      "dateLabel": "September 2025 – Present",
+      "summary": "Postgraduate programme focused on machine learning, natural language processing, statistical modelling, distributed data processing, big data architectures and data visualisation."
+    },
+    {
+      "institution": "Comillas Pontifical University",
+      "studyType": "Computer Science Engineering Degree (Master’s Level – EQF 7)",
+      "dateLabel": "September 2004 – July 2007",
+      "summary": "Artificial Intelligence, Software Architecture, Advanced Programming, Information Security and Project Management."
+    },
+    {
+      "institution": "Comillas Pontifical University",
+      "studyType": "Technical Degree in Computer Science Engineering (Bachelor’s Level – EQF 6)",
+      "dateLabel": "September 2000 – July 2004",
+      "summary": "Software Engineering, Algorithms and Data Structures, Computer Systems, Databases and Networks."
+    },
+    {
+      "institution": "Founderz",
+      "studyType": "Master’s in AI and Innovation",
+      "dateLabel": "2025 – 2026",
+      "summary": "Specialised programme in generative AI, AI agents, intelligent automation, prompt engineering and agentic software development. Practical exploration of AI harnesses, DAG-based workflows and AI development tools, including Claude, OpenAI Codex, Devin and Cursor."
+    },
+    {
+      "institution": "The Power School",
+      "studyType": "MBA (with a Specialisation in Marketing)",
+      "dateLabel": "2022 – 2024",
+      "summary": "Business management programme focused on strategy, leadership, finance, entrepreneurship, digital transformation and marketing, with an emphasis on business growth and innovation."
+    }
+  ],
+  "skills": [
+    {
+      "name": "AI & Generative AI Engineering",
+      "keywords": [
+        "Large Language Models (LLMs)",
+        "Retrieval-Augmented Generation (RAG)",
+        "embeddings",
+        "semantic search",
+        "prompt engineering",
+        "NLP",
+        "machine learning fundamentals",
+        "Model Context Protocol (MCP)",
+        "Ollama",
+        "Open WebUI"
+      ]
+    },
+    {
+      "name": "AI-Assisted Software Development",
+      "keywords": [
+        "Cursor",
+        "Claude",
+        "OpenAI Codex",
+        "Devin",
+        "AI-assisted development workflows",
+        "Training in AI agents and AI harness engineering and DAG-based workflows"
+      ]
+    },
+    {
+      "name": "Software Engineering & Architecture",
+      "keywords": [
+        "Java (1.4–25)",
+        "Python",
+        "Scala",
+        "Spring Boot",
+        "Spring Cloud",
+        "Dropwizard",
+        "REST APIs",
+        "microservices",
+        "Domain-Driven Design (DDD)",
+        "event-driven architecture"
+      ]
+    },
+    {
+      "name": "Cloud, Platform & DevOps",
+      "keywords": [
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "distributed systems",
+        "RabbitMQ",
+        "Testcontainers",
+        "WireMock",
+        "TDD",
+        "BDD"
+      ]
+    },
+    {
+      "name": "Data Engineering & Storage",
+      "keywords": [
+        "Apache Spark",
+        "Apache Kafka",
+        "ETL",
+        "data lakes",
+        "Google BigQuery",
+        "Avro",
+        "Parquet",
+        "PostgreSQL",
+        "Elasticsearch",
+        "MongoDB"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Local RAG Platform",
+      "type": "Personal Project",
+      "description": "Implemented a local RAG platform for intelligent document retrieval using Ollama, Open WebUI and open-source LLMs, integrating embeddings, semantic search and knowledge bases. Deployed using Docker and Kubernetes."
+    },
+    {
+      "name": "Enterprise Generative AI Architecture",
+      "type": "Founderz Master’s Final Project",
+      "description": "Designed an enterprise RAG architecture for intelligent document retrieval, covering document ingestion, chunking, embeddings, indexing, access control, security and AI governance."
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Fluent"
+    }
+  ],
+  "internships": [
+    "Telefónica · London, UK · 2005 – 2007",
+    "IFS Defence · London, UK · 2004",
+    "Indra · Madrid, Spain · Summer 2003",
+    "Comillas Pontifical University · Madrid, Spain · 2001, 2002 and 2003"
+  ]
+}
