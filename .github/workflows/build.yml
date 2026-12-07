@@ -1,22 +1,37 @@
 name: Build resume
 on:
   push:
-    branches: [main]
+    branches: [main, master]
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: resume-publication
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install playwright
+      - run: pip install playwright python-docx==1.2.0
       - run: python -m playwright install --with-deps chromium
       - run: python scripts/generate.py
+      - run: python scripts/generate_docx.py
       - uses: actions/upload-artifact@v4
         with:
           name: resume
           path: output/
+      - name: Publish stable downloads
+        if: github.ref_name == github.event.repository.default_branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view cv-latest >/dev/null 2>&1; then
+            gh release create cv-latest --target "$GITHUB_SHA" --title 'Current CV' --notes 'Automatically generated CV downloads.' --latest=false
+          fi
+          gh release upload cv-latest output/resume.en.* --clobber
